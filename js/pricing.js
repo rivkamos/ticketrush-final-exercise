@@ -1,4 +1,3 @@
-﻿// מחירי כרטיסים
 const TICKET_PRICE = 350;
 const MEMBER_PRICE = Math.round(TICKET_PRICE * 0.8);
 const SERVICE_FEE = 12;
@@ -10,7 +9,7 @@ function maxTickets(isMember) {
   return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
-function calcTotal(qty, isStudent = false, isMember = false) {
+function calcTotal(qty, isMember = false, isStudent = false) {
   if (!Number.isInteger(qty) || qty < 1 || qty > maxTickets(isMember)) {
     return null;
   }
@@ -18,7 +17,7 @@ function calcTotal(qty, isStudent = false, isMember = false) {
   const discount = isMember ? 0.20 : (isStudent ? STUDENT_DISCOUNT : 0);
   const ticketPrice = TICKET_PRICE * (1 - discount);
 
-  return qty * (ticketPrice + SERVICE_FEE);
+  return qty * ticketPrice + qty * SERVICE_FEE;
 }
 
 if (typeof module !== 'undefined') {
