@@ -1,6 +1,5 @@
-// עיצוב מחירים לתצוגה
-function formatPrice(amount) {
-  return '₪' + amount.toFixed(2);
+﻿function formatPrice(amount) {
+  return '₪' + Number(amount).toFixed(2);
 }
 
 if (typeof module !== 'undefined') {
