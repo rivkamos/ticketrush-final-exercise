@@ -1,1 +1,5 @@
-  PAYMENT_API_KEY: ""
+﻿// הגדרות חיבור לספק התשלומים - דוגמה
+const CONFIG = {
+  PAYMENT_API_KEY: 'YOUR_API_KEY_HERE',
+  PAYMENT_URL: 'https://payments.example.com/v1'
+};
