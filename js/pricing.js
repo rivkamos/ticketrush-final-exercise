@@ -1,39 +1,35 @@
-// מחירון TicketRush
-const TICKET_PRICE = 350; // ₪ לכרטיס
-<<<<<<< HEAD
-const MEMBER_PRICE = Math.round(TICKET_PRICE * 0.8); // ₪ לכרטיס לחברת מועדון (20% הנחה)
-const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס (בלי הנחה)
-const MAX_TICKETS = 8;    // מקסימום כרטיסים ללקוחה רגילה
-const MEMBER_MAX_TICKETS = 4; // מקסימום כרטיסים לחברת מועדון
-=======
-const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
-const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
-const STUDENT_DISCOUNT = 0.15; // מבצע סטודנטיות: 15% על מחיר הכרטיס
->>>>>>> origin/dana/promo
+﻿// מחירי כרטיסים
+const TICKET_PRICE = 350;
+const MEMBER_PRICE = Math.round(TICKET_PRICE * 0.8);
+const SERVICE_FEE = 12;
+const MAX_TICKETS = 8;
+const MEMBER_MAX_TICKETS = 6;
+const STUDENT_DISCOUNT = 0.15;
 
 function maxTickets(isMember) {
   return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
-<<<<<<< HEAD
-function calcTotal(qty, isMember) {
+function calcTotal(qty, isStudent = false, isMember = false) {
   if (!Number.isInteger(qty) || qty < 1 || qty > maxTickets(isMember)) {
     return null;
   }
-  const price = isMember ? MEMBER_PRICE : TICKET_PRICE;
-  return qty * (price + SERVICE_FEE);
+
+  const discount = isMember ? 0.20 : (isStudent ? STUDENT_DISCOUNT : 0);
+  const ticketPrice = TICKET_PRICE * (1 - discount);
+
+  return qty * (ticketPrice + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { TICKET_PRICE, MEMBER_PRICE, SERVICE_FEE, MAX_TICKETS, MEMBER_MAX_TICKETS, maxTickets, calcTotal };
+  module.exports = {
+    TICKET_PRICE,
+    MEMBER_PRICE,
+    SERVICE_FEE,
+    MAX_TICKETS,
+    MEMBER_MAX_TICKETS,
+    STUDENT_DISCOUNT,
+    maxTickets,
+    calcTotal
+  };
 }
-=======
-function calcTotal(qty, isStudent) {
-  const ticket = isStudent ? TICKET_PRICE * (1 - STUDENT_DISCOUNT) : TICKET_PRICE;
-  return qty * (ticket + SERVICE_FEE);
-}
-
-if (typeof module !== 'undefined') {
-  module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, STUDENT_DISCOUNT, maxTickets, calcTotal };
-}
->>>>>>> origin/dana/promo
