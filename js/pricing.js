@@ -4,7 +4,7 @@ const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
 const STUDENT_DISCOUNT = 0.15; // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
-const MAX_TICKETS_MEMBER = 4;
+const MAX_TICKETS_MEMBER = 6;
 const MEMBER_DISCOUNT = 0.2;
 
 function maxTickets(isMember) {
