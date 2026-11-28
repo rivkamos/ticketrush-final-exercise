@@ -5,11 +5,10 @@ const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
 const STUDENT_DISCOUNT = 0.15; // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
 const MEMBER_DISCOUNT = 0.2;
-const REGULAR_MAX = 4;
+const MEMBER_MAX = 6; 
 function maxTickets(isMember = false) {
-  return isMember ? MAX_TICKETS : REGULAR_MAX;
+  return isMember ? MEMBER_MAX : MAX_TICKETS;
 }
-
 function calcTotal(qty, isMember = false, isStudent = false) {
   if (qty < 1 || qty > maxTickets(isMember)) return null;
   const discount = Math.max(
