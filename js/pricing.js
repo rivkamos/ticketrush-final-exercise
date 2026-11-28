@@ -6,7 +6,7 @@ const MEMBER_DISCOUNT = 0.2;    // חברת מועדון: 20% על מחיר הכ
 const STUDENT_DISCOUNT = 0.15;  // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
 function maxTickets(isMember) {
-  return isMember ? 4 : MAX_TICKETS;
+  return isMember ? 6 : MAX_TICKETS;
 }
 
 function calcTotal(qty, isMember, isStudent) {
