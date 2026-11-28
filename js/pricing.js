@@ -1,19 +1,26 @@
 const TICKET_PRICE = 350;
 const SERVICE_FEE = 12;
 const MAX_TICKETS = 8;
+const STUDENT_DISCOUNT = 0.15;
+const MEMBER_DISCOUNT = 0.20;
 
 function maxTickets(isMember = false) {
   return isMember ? 4 : MAX_TICKETS;
 }
 
-function calcTotal(qty, isMember = false) {
+function calcTotal(qty, isMember = false, isStudent = false) {
   if (qty < 1 || qty > maxTickets(isMember)) {
     return null;
   }
 
-  const price = isMember ? TICKET_PRICE * 0.8 : TICKET_PRICE;
+  const discount = Math.max(
+    isMember ? MEMBER_DISCOUNT : 0,
+    isStudent ? STUDENT_DISCOUNT : 0
+  );
 
-  return qty * (price + SERVICE_FEE);
+  const ticket = TICKET_PRICE * (1 - discount);
+
+  return qty * (ticket + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
@@ -21,6 +28,7 @@ if (typeof module !== 'undefined') {
     TICKET_PRICE,
     SERVICE_FEE,
     MAX_TICKETS,
+    STUDENT_DISCOUNT,
     maxTickets,
     calcTotal
   };
