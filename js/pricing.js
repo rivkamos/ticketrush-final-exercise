@@ -9,8 +9,12 @@ function maxTickets(isMember) {
   }
   return MAX_TICKETS;
 }
-function calcTotal(qty) {
-  return qty * (TICKET_PRICE + SERVICE_FEE);
+function calcTotal(qty, isMember) {
+  if (qty < 1 || qty > maxTickets(isMember)) {
+    return null;
+  }
+  var price = isMember ? TICKET_PRICE * 80 / 100 : TICKET_PRICE;
+  return qty * (price + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
