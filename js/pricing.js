@@ -10,6 +10,7 @@ function maxTickets(isMember) {
 }
 
 function calcTotal(qty, isMember) {
+  if (qty < 1 || qty > maxTickets(isMember)) return null;
   const price = isMember ? TICKET_PRICE * (1 - MEMBER_DISCOUNT) : TICKET_PRICE;
   return qty * (price + SERVICE_FEE);
 }
