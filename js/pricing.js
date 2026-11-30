@@ -2,7 +2,7 @@
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
-const MEMBER_MAX_TICKETS = 4; 
+const MEMBER_MAX_TICKETS = 6; 
 const MEMBER_DISCOUNT_PCT = 20;
 const STUDENT_DISCOUNT = 15; // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
@@ -25,5 +25,4 @@ function calcTotal(qty, isMember = false, isStudent = false) {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, STUDENT_DISCOUNT, maxTickets, calcTotal };
-}
+  module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, MEMBER_MAX_TICKETS, MEMBER_DISCOUNT_PCT, STUDENT_DISCOUNT, maxTickets, calcTotal };}
