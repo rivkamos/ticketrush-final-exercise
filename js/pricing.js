@@ -18,5 +18,8 @@ function calcTotal(qty, isMember = false) {
 }
 
 if (typeof module !== 'undefined') {
-  module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, maxTickets, calcTotal };
-}
+  module.exports = {
+    TICKET_PRICE, SERVICE_FEE, MAX_TICKETS,
+    MEMBER_MAX_TICKETS, MEMBER_DISCOUNT_PERCENT,
+    maxTickets, calcTotal,
+  }}
