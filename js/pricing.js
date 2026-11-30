@@ -1,15 +1,16 @@
 // מחירון TicketRush
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
-const MAX_TICKETS = 8; 
-const MEMBER_MAX_TICKETS = 6;   // מקסימום כרטיסים להזמנה
+const MAX_TICKETS = 8;          // מקסימום כרטיסים להזמנה ללקוחה רגילה
+const MEMBER_MAX_TICKETS = 6;   // מקסימום כרטיסים להזמנה לחברת מועדון
+const MEMBER_DISCOUNT = 20;     // % הנחה על מחיר הכרטיס לחברת מועדון
 
-function maxTickets(isMember= false) {
-  return isMember?MEMBER_MAX_TICKETS:MAX_TICKETS;
+function maxTickets(isMember = false) {
+  return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
-function calcTotal(qty) {
-if (qty < 1 || qty > maxTickets(isMember)) {
+function calcTotal(qty, isMember = false) {
+  if (qty < 1 || qty > maxTickets(isMember)) {
     return null;
   }
   const ticketPrice = isMember
