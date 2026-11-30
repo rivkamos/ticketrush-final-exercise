@@ -1,0 +1,6 @@
+
+// הגדרות חיבור לספק התשלומים
+const CONFIG = {
+  PAYMENT_API_KEY: YOUR_API_KEY_HERE,
+  PAYMENT_URL:'YOUR_URL_HERE'
+};
