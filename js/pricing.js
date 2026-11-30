@@ -10,6 +10,9 @@ function maxTickets(isMember = false) {
 }
 
 function calcTotal(qty, isMember = false) {
+  if (!(qty >= 1) || qty > maxTickets(isMember)) {
+    return null;
+  }
   const ticketPrice = isMember
     ? Math.round(TICKET_PRICE * (1 - MEMBER_DISCOUNT))
     : TICKET_PRICE;
