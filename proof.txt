@@ -1,0 +1,378 @@
+### git worktree list
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/ticketrush-final-exercise" 07437e2 [main]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-concert-date"           1fb3484 [hotfix/concert-date]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-early-access"           3ec4b41 [feature/early-access]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-hotfix-price"           6bd0c3e [hotfix/price]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-noa-review"             31ba993 [review/noa-refund]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-untrack-key"            c37f8b8 [security/untrack-key]
+"C:/Users/User/Desktop/\327\234\327\231\327\236\327\225\327\223\327\231\327\235 \327\252\327\233\327\240\327\225\327\252 \327\251\327\240\327\224 \327\221/\327\222\327\231\327\230/2/tr-waitlist"               0e808c1 [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access                                     3ec4b41 (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-early-access) feat: raise club member ticket limit from 4 to 6
++ feature/waitlist                                         0e808c1 (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-waitlist) feat: add joinWaitlist for sold-out waitlist signups
++ hotfix/concert-date                                      1fb3484 (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-concert-date) fix: correct concert date in events.js
++ hotfix/price                                             6bd0c3e (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-hotfix-price) revert: undo "perf: faster price formatting" that showed ₪0.00 prices
+* main                                                     07437e2 [origin/main: ahead 17] feat: merge waitlist into main
++ review/noa-refund                                        31ba993 (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-noa-review) [origin/noa/refund: ahead 1] docs: add review of noa/refund (refund includes service fee, tests fail)
++ security/untrack-key                                     c37f8b8 (C:/Users/User/Desktop/לימודים תכנות שנה ב/גיט/2/tr-untrack-key) docs: add js/config.example.js template without real API key
+  remotes/origin/HEAD                                      -> origin/main
+  remotes/origin/brachi-kravitz/feature/early-access       6356396 feat: raise member ticket limit from 4 to 6
+  remotes/origin/brachi-kravitz/feature/waitlist           3688ea0 feat: add joinWaitlist for sold-out waitlist
+  remotes/origin/brachi-kravitz/hotfix/price               1a5cafe Revert "perf: faster price formatting"
+  remotes/origin/brachi-kravitz/main                       8115364 Merge branch 'security/untrack-key'
+  remotes/origin/brachi-kravitz/result                     73ba073 result brachi-kravitz 100/100
+  remotes/origin/brachi-kravitz/review/noa-refund          e8c7c56 review: noa/refund - refund wrongly includes service fee, not approved
+  remotes/origin/brachi-kravitz/security/untrack-key       a62dd97 security: stop tracking config.js (API key), add config.example.js
+  remotes/origin/chaya-frishman/feature/early-access       33e478a feat: raise member ticket limit to six
+  remotes/origin/chaya-frishman/feature/waitlist           3d741bf feat: add ticket waitlist
+  remotes/origin/chaya-frishman/hotfix/price               a1d90a1 Revert "perf: faster price formatting"
+  remotes/origin/chaya-frishman/main                       b8c0d84 Merge branch 'feature/waitlist'
+  remotes/origin/chaya-frishman/result                     bf18809 result chaya-frishman 100/100
+  remotes/origin/chaya-frishman/review/noa-refund          c155dc1 docs: review Noa refund calculation
+  remotes/origin/chaya-garbuz/feature/early-access         779f4b7 feat: raise member ticket limit from 4 to 6
+  remotes/origin/chaya-garbuz/feature/waitlist             467b923 feat: add joinWaitlist for sold-out events
+  remotes/origin/chaya-garbuz/hotfix/concert-date          3460b01 fix: correct concert date in events.js
+  remotes/origin/chaya-garbuz/hotfix/price                 a1c108a Revert "perf: faster price formatting"
+  remotes/origin/chaya-garbuz/main                         1d3e416 security: stop tracking config.js with API key, add config example
+  remotes/origin/chaya-garbuz/result                       18a3e7b result chaya-garbuz 100/100
+  remotes/origin/chaya-garbuz/review/noa-refund            fe647c0 docs: review of noa/refund - service fee refunded by mistake
+  remotes/origin/chaya-garbuz/security/untrack-key         1d3e416 security: stop tracking config.js with API key, add config example
+  remotes/origin/chaya-koller/feature/early-access         1412556 feat: raise club member limit to 6 tickets per order
+  remotes/origin/chaya-koller/feature/waitlist             bec8995 feat: add waitlist signup with email validation
+  remotes/origin/chaya-koller/hotfix/concert-date          5e62c88 fix: correct concert date in events.js
+  remotes/origin/chaya-koller/hotfix/price                 579d10a Revert "perf: faster price formatting"
+  remotes/origin/chaya-koller/main                         fff7791 Merge branch 'feature/waitlist'
+  remotes/origin/chaya-koller/result                       c17008b result chaya-koller 100/100
+  remotes/origin/chaya-koller/review/noa-refund            0de3a3f docs: review refund calculation and request fixes
+  remotes/origin/chaya-koller/security/untrack-key         5436b64 security: untrack payment config and add example file
+  remotes/origin/dana/promo                                7ba2094 test: add student discount tests
+  remotes/origin/dvora-wiess/feature/early-access          1ce9475 feat: raise member ticket limit from 4 to 6
+  remotes/origin/dvora-wiess/feature/waitlist              acb216f feat: add waitlist joinWaitlist function
+  remotes/origin/dvora-wiess/fix/remove-api-key            1563770 security: stop tracking config.js, add example config
+  remotes/origin/dvora-wiess/hotfix/price                  f9ca8fb fix: revert perf formatting that showed 0.00 prices
+  remotes/origin/dvora-wiess/hotfix/show-date              39bf517 fix: correct concert date in events.js
+  remotes/origin/dvora-wiess/main                          fd9415f Merge branch 'feature/waitlist'
+  remotes/origin/dvora-wiess/result                        83ac01a result dvora-wiess 96/100
+  remotes/origin/dvora-wiess/review/noa-refund             272dfb0 docs: review of noa/refund - service fee wrongly refunded
+  remotes/origin/dvori-werner/feature/early-access         ea988fa feat: raise member ticket limit from 4 to 6
+  remotes/origin/dvori-werner/feature/waitlist             fc13224 feat: add joinWaitlist for sold-out events
+  remotes/origin/dvori-werner/hotfix/price                 f1b3ade Revert "perf: faster price formatting"
+  remotes/origin/dvori-werner/main                         465c3dc Merge branch 'feature/waitlist'
+  remotes/origin/dvori-werner/result                       8af8f8b result dvori-werner 100/100
+  remotes/origin/dvori-werner/review/noa-refund            8466ab2 docs: review of noa/refund - service fee is refunded by mistake
+  remotes/origin/efrat-bloch/feature/early-access          efe45dd test: fix expected total for 6 member tickets
+  remotes/origin/efrat-bloch/feature/waitlist              9ff5d3e fix: reject invalid emails in joinWaitlist
+  remotes/origin/efrat-bloch/fix/remove-api-key            d7032a3 Stop tracking config.js with API key, add config.example.js template
+  remotes/origin/efrat-bloch/hotfix/price                  a4c41d6 Revert "perf: faster price formatting"
+  remotes/origin/efrat-bloch/main                          c2f2637 Merge branch 'feature/waitlist'
+  remotes/origin/efrat-bloch/result                        d62514d result efrat-bloch 100/100
+  remotes/origin/efrat-bloch/review/noa-refund             a9e6b8e review: refund formula wrongly includes service fee
+  remotes/origin/eti-cohen/feature/early-access            8a3015b Raise club member ticket quota from 4 to 6 per order
+  remotes/origin/eti-cohen/feature/waitlist                2da3160 Add joinWaitlist: normalize email, validate, avoid duplicates, no mutation
+  remotes/origin/eti-cohen/hotfix/concert-date             1c17a7b fix: correct concert date in events.js
+  remotes/origin/eti-cohen/hotfix/price                    c51b923 Revert "perf: faster price formatting"
+  remotes/origin/eti-cohen/main                            9db5006 security: untrack js/config.js, add config.example.js
+  remotes/origin/eti-cohen/result                          37efd04 result eti-cohen 100/100
+  remotes/origin/eti-cohen/review/noa-refund               5b3eae2 Add review of noa/refund: service fee wrongly refunded, 2 tests fail
+  remotes/origin/feature/early-access                      b12ce4d Raise member ticket limit from 4 to 6
+  remotes/origin/feature/waitlist                          12d2bdf Add joinWaitlist with email normalization, validation and dedupe
+  remotes/origin/hotfix/price                              aba5265 Revert "perf: faster price formatting"
+  remotes/origin/iti-ravitz/alert/7-date-fix               77dd343 fix: correct concert date in events.js
+  remotes/origin/iti-ravitz/backup/main-before-f3          788c5bf fix: correct concert date in events.js
+  remotes/origin/iti-ravitz/backup/main-work               2d69100 WIP: try removing ticket limits
+  remotes/origin/iti-ravitz/change-price                   70bb791 fix: update pricing
+  remotes/origin/iti-ravitz/feature/change-price           e4536ad Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+  remotes/origin/iti-ravitz/feature/early-access           dee6cde fix: align student and member discounts
+  remotes/origin/iti-ravitz/feature/final-upload           2d69100 WIP: try removing ticket limits
+  remotes/origin/iti-ravitz/feature/waitlist               aa78387 feat: add customer waitlist
+  remotes/origin/iti-ravitz/hotfix/price                   dc6cb3c Revert "perf: faster price formatting"
+  remotes/origin/iti-ravitz/main                           c3a2b54 test: update student discount signature
+  remotes/origin/iti-ravitz/result                         72eafd6 result iti-ravitz 95/100
+  remotes/origin/iti-ravitz/review/noa-refund              fa8dabc docs: add review for noa refund
+  remotes/origin/iti-ravitz/security/remove-api-key        166d918 security: protect  API key
+  remotes/origin/lea-shtul/feature/early-access            9475612 feat: raise member ticket limit from 4 to 6
+  remotes/origin/lea-shtul/feature/waitlist                8ea264b feat: add customer waitlist
+  remotes/origin/lea-shtul/hotfix/price                    762c3b4 Revert "perf: faster price formatting"
+  remotes/origin/lea-shtul/main                            6c8c8ab Merge branch 'security/untrack-key'
+  remotes/origin/lea-shtul/result                          5796af5 result lea-shtul 100/100
+  remotes/origin/lea-shtul/review/noa-refund               7838fb7 docs: review of noa/refund
+  remotes/origin/lea-shtul/security/untrack-key            673df84 security: untrack API key config, add config.example.js
+  remotes/origin/main                                      155473a Restore exercise state: undo student revert of "perf: faster price formatting"
+  remotes/origin/miri-fridman/feature/early-access         f33dd4c Raise member ticket limit from 4 to 6
+  remotes/origin/miri-fridman/feature/waitlist             ffdb3d9 Add joinWaitlist function
+  remotes/origin/miri-fridman/hotfix/concert-date          83b13d4 fix: correct concert date in events.js
+  remotes/origin/miri-fridman/hotfix/price                 9480333 Revert "perf: faster price formatting"
+  remotes/origin/miri-fridman/main                         2253a7f Merge branch 'security/untrack-key'
+  remotes/origin/miri-fridman/result                       38955a4 result miri-fridman 100/100
+  remotes/origin/miri-fridman/review/noa-refund            7b1bfa1 Review noa/refund: service fee is refunded by mistake
+  remotes/origin/miri-fridman/security/untrack-key         ea2e8e8 Stop tracking config.js and add example config
+  remotes/origin/miri-rot/feature/early-access             6956416 Stop tracking config.js with API key, add example config
+  remotes/origin/miri-rot/feature/waitlist                 9eab810 Fix student test to use final calcTotal signature
+  remotes/origin/miri-rot/hotfix/price                     10022ce Revert "perf: faster price formatting"
+  remotes/origin/miri-rot/main                             9eab810 Fix student test to use final calcTotal signature
+  remotes/origin/miri-rot/result                           4ae713c result miri-rot 87/100
+  remotes/origin/miri-rot/review/noa-refund                fb522b0 Review noa/refund: service fee refunded by mistake
+  remotes/origin/naama-blum/feature/early-access           1aeaf2a Update ticket limits: members up to 6, regular customers up to 8
+  remotes/origin/naama-blum/feature/waitlist               e678a4e Add joinWaitlist for sold-out events
+  remotes/origin/naama-blum/hotfix/event-date              782ab25 fix: correct concert date in events.js
+  remotes/origin/naama-blum/hotfix/price                   558a9aa Revert "perf: faster price formatting"
+  remotes/origin/naama-blum/main                           f2d6f13 Merge security/untrack-key: remove API key from tracking
+  remotes/origin/naama-blum/result                         e9e9847 result naama-blum 100/100
+  remotes/origin/naama-blum/review/noa-refund              3b1ff45 Review noa/refund: refund wrongly includes service fee, not ready to merge
+  remotes/origin/naama-blum/security/untrack-key           baff4d3 Security: stop tracking config.js with API key, add config.example.js
+  remotes/origin/noa/refund                                e50109b test: refund tests
+  remotes/origin/racheli-glick/feature/early-access        266210d Raise member ticket limit from 4 to 6 per order
+  remotes/origin/racheli-glick/feature/waitlist            12d2bdf Add joinWaitlist with email normalization, validation and dedupe
+  remotes/origin/racheli-glick/hotfix/concert-date         6194ff8 fix: correct concert date in events.js
+  remotes/origin/racheli-glick/hotfix/price                8656679 Revert "perf: faster price formatting"
+  remotes/origin/racheli-glick/main                        ee8a2ca Merge branch 'feature/waitlist'
+  remotes/origin/racheli-glick/result                      563d093 result racheli-glick 92/100
+  remotes/origin/racheli-glick/review/noa-refund           309ef16 Add code review for noa/refund: refund includes service fee
+  remotes/origin/racheli-glick/security/untrack-key        ad8eca6 Stop tracking config.js with API key and add config.example.js
+  remotes/origin/racheli-man/feature/early-access          46a821f feat: raise member ticket limit from 4 to 6
+  remotes/origin/racheli-man/feature/waitlist              25ac0cb revert: undo faster price formatting that broke price display
+  remotes/origin/racheli-man/hotfix/price                  25ac0cb revert: undo faster price formatting that broke price display
+  remotes/origin/racheli-man/hotfix/show-date              482a44e fix: correct concert date in events.js
+  remotes/origin/racheli-man/main                          76cc4e4 Merge branch 'feature/early-access'
+  remotes/origin/racheli-man/result                        57d2872 result racheli-man 86/100
+  remotes/origin/racheli-man/review/noa-refund             5ffc8d9 docs: review of noa/refund - refund wrongly includes service fee
+  remotes/origin/racheli-man/security/untrack-key          850a935 security: untrack config.js with API key, add config.example.js
+  remotes/origin/review/noa-refund                         3777e0e docs: review Noa refund implementation
+  remotes/origin/riki-liberman/feature/early-access        c869b81 feat: raise member ticket limit to 6
+  remotes/origin/riki-liberman/feature/waitlist            9d6832f feat: add waitlist join function
+  remotes/origin/riki-liberman/hotfix/price                0b221ca Revert "perf: faster price formatting"
+  remotes/origin/riki-liberman/main                        5d62b01 Merge branch 'feature/waitlist'
+  remotes/origin/riki-liberman/result                      ac19c12 result riki-liberman 100/100
+  remotes/origin/riki-liberman/review/noa-refund           eb5dfc6 docs: review of noa refund - service fee refunded
+  remotes/origin/rivki-lifkovich/feature/early-access      12b6413 fix: increase member ticket limit to six
+  remotes/origin/rivki-lifkovich/feature/waitlist          4c18595 feat: add customer waitlist
+  remotes/origin/rivki-lifkovich/hotfix/price              2425efb Revert "perf: faster price formatting"
+  remotes/origin/rivki-lifkovich/main                      b0d43bb merge: add customer waitlist
+  remotes/origin/rivki-lifkovich/result                    f9555cc result rivki-lifkovich 98/100
+  remotes/origin/rivki-lifkovich/review/noa-refund         6b10854 docs: review Noa refund implementation
+  remotes/origin/ruth-weungarten/feature/early-access      539c8e9 Raise member ticket limit from 4 to 6
+  remotes/origin/ruth-weungarten/feature/waitlist          ad5f83a Add joinWaitlist with email normalization and validation
+  remotes/origin/ruth-weungarten/hotfix/concert-date       a51fec3 fix: correct concert date in events.js
+  remotes/origin/ruth-weungarten/hotfix/price              1e0b583 Revert "perf: faster price formatting"
+  remotes/origin/ruth-weungarten/main                      c43c8bc Merge branch 'feature/waitlist'
+  remotes/origin/ruth-weungarten/result                    e4d8f4f result ruth-weungarten 100/100
+  remotes/origin/ruth-weungarten/review/noa-refund         a2dc05e Review noa/refund: refund wrongly includes service fee, tests fail
+  remotes/origin/ruth-weungarten/security/remove-api-key   a7c5e1c Ignore config.js and add config.example.js
+  remotes/origin/ruth/fixes                                0059fff wip: try new fonts
+  remotes/origin/ruty-shandorfi/feature/early-access       3619db9 feat: increase member ticket limit to six
+  remotes/origin/ruty-shandorfi/feature/waitlist           b378a96 feat: add email waitlist
+  remotes/origin/ruty-shandorfi/hotfix/price               aba5265 Revert "perf: faster price formatting"
+  remotes/origin/ruty-shandorfi/main                       ffe7b54 Merge branch 'feature/waitlist'
+  remotes/origin/ruty-shandorfi/result                     91223d8 result ruty-shandorfi 100/100
+  remotes/origin/ruty-shandorfi/review/noa-refund          3777e0e docs: review Noa refund implementation
+  remotes/origin/sari-mintzer/feature/early-access         629bd2b feat: raise member ticket limit from 4 to 6
+  remotes/origin/sari-mintzer/feature/waitlist             b951ed2 feat: add joinWaitlist for sold-out waitlist signups
+  remotes/origin/sari-mintzer/hotfix/concert-date          83de806 fix: correct concert date in events.js
+  remotes/origin/sari-mintzer/hotfix/price                 e738d85 Revert "perf: faster price formatting"
+  remotes/origin/sari-mintzer/main                         db8d21e merge: stop tracking payment config key
+  remotes/origin/sari-mintzer/result                       ac9da17 result sari-mintzer 100/100
+  remotes/origin/sari-mintzer/review/noa-refund            58c38f8 docs: review of noa/refund - service fee wrongly refunded
+  remotes/origin/sari-mintzer/security/untrack-key         a828cc2 security: stop tracking config.js, ignore it and add config.example.js
+  remotes/origin/sari-shtainovitz/feature/early-access     aa1dfc7 raise member ticket limit from 4 to 6
+  remotes/origin/sari-shtainovitz/feature/waitlist         2bb5fcb add joinWaitlist for sold out events
+  remotes/origin/sari-shtainovitz/hotfix/concert-date      b3ff09b fix: correct concert date in events.js
+  remotes/origin/sari-shtainovitz/hotfix/price             4402e18 Revert "perf: faster price formatting"
+  remotes/origin/sari-shtainovitz/main                     ee8c6d7 Merge branch 'feature/waitlist'
+  remotes/origin/sari-shtainovitz/result                   febd5b1 result sari-shtainovitz 100/100
+  remotes/origin/sari-shtainovitz/review/noa-refund        488bd2c review of noa/refund - service fee refunded by mistake
+  remotes/origin/sari-shtainovitz/security/untrack-key     54a8367 ignore config.js and add config.example.js template
+  remotes/origin/shifi-cohen/feature/early-access          2209864 feat: raise member ticket limit from 4 to 6
+  remotes/origin/shifi-cohen/feature/waitlist              d6f3601 test: cover waitlist validation and duplicates
+  remotes/origin/shifi-cohen/hotfix/concert-date           daf53b9 fix: correct concert date in events.js
+  remotes/origin/shifi-cohen/hotfix/price                  eb4295e Revert "perf: faster price formatting"
+  remotes/origin/shifi-cohen/main                          9e1cac4 merge: add sold-out waitlist
+  remotes/origin/shifi-cohen/result                        bed7b9c result shifi-cohen 100/100
+  remotes/origin/shifi-cohen/review/noa-refund             390c15c docs: review noa/refund - service fee is wrongly refunded
+  remotes/origin/shifi-cohen/security/untrack-key          c302b75 security: stop tracking payment API key and add config example
+  remotes/origin/shifra-ravitz/feature/early-access        125effc feat: increase member ticket limit to 6
+  remotes/origin/shifra-ravitz/feature/waitlist            ab8f17b feat: add email waitlist
+  remotes/origin/shifra-ravitz/hotfix/price                0915e5b Revert "perf: faster price formatting"
+  remotes/origin/shifra-ravitz/main                        c97e0e1 Merge branch 'feature/waitlist'
+  remotes/origin/shifra-ravitz/result                      8996654 result shifra-ravitz 100/100
+  remotes/origin/shifra-ravitz/review/noa-refund           0550878 review: identify refund calculation bug
+  remotes/origin/shulamit-ravitz/feature/waitlist          5d1bd85 feat: implement email waitlist
+  remotes/origin/shulamit-ravitz/hotfix/price              cb6d601 Revert "perf: faster price formatting"
+  remotes/origin/shulamit-ravitz/main                      ed54c44 Merge branch 'security/remove-api-key'
+  remotes/origin/shulamit-ravitz/result                    9f79ab3 result shulamit-ravutz 97/100
+  remotes/origin/shulamit-ravutz/review/noa-refund         f878ea5 review: identify incorrect refund calculation
+  remotes/origin/shulamit-ravutz/security/remove-api-key   7b8b7e6 security: remove tracked API key and add example config
+  remotes/origin/shulamit-ravןtz/feature/early-access      f72c2f7 feat: increase member ticket limit from 4 to 6
+  remotes/origin/shulamit-zohar/feature/early-access       dfc0187 feat: update member ticket limit
+  remotes/origin/shulamit-zohar/hotfix/price               2207976 Revert "perf: faster price formatting"
+  remotes/origin/shulamit-zohar/main                       d3250be feat: add early access and waitlist
+  remotes/origin/shulamit-zohar/result                     0976d45 result shulamit-zohar 81/100
+  remotes/origin/yael-yakovzon/feature/early-access        fab015f feat: raise member ticket limit from 4 to 6
+  remotes/origin/yael-yakovzon/feature/waitlist            7b24716 feat: add joinWaitlist for sold-out events with tests
+  remotes/origin/yael-yakovzon/hotfix/price                7c2dc58 Revert "perf: faster price formatting"
+  remotes/origin/yael-yakovzon/main                        db62970 fix: correct concert date in events.js
+  remotes/origin/yael-yakovzon/result                      62cead9 result yael-yakovzon 100/100
+  remotes/origin/yael-yakovzon/review/noa-refund           f28b9e8 docs: review noa/refund - service fee is wrongly refunded
+  remotes/origin/yael-yakovzon/security/untrack-key        758d0dd security: stop tracking payment API key and add config example
+  remotes/origin/zilberberg-batya/feature/early-access     2418a68 feat(pricing): raise club member ticket cap from 4 to 6 per order
+  remotes/origin/zilberberg-batya/feature/waitlist         357d313 test(waitlist): cover validation, normalisation, duplicates and immutability
+  remotes/origin/zilberberg-batya/hotfix/price             bbca597 fix(format): revert broken price formatting that showed 0.00 to customers
+  remotes/origin/zilberberg-batya/main                     01218a2 merge: release waitlist sign-up into main
+  remotes/origin/zilberberg-batya/result                   dac1c60 result zilberberg-batya 96/100
+  remotes/origin/zilberberg-batya/review/noa-refund        b1206d8 review: noa/refund is not ready to merge - refund formula includes the service fee
+  remotes/origin/zilberberg-batya/security/untrack-api-key 9bc9099 security: stop tracking js/config.js which held the payment API key
+  remotes/origin/zipi-ginzburg/feature/early-access        8b94a7e feat: raise member ticket quota from 4 to 6
+  remotes/origin/zipi-ginzburg/feature/waitlist            7b83d67 feat: add joinWaitlist with email validation and dedupe
+  remotes/origin/zipi-ginzburg/hotfix/concert-date         cac85e4 fix: correct concert date in events.js
+  remotes/origin/zipi-ginzburg/hotfix/price                34bec51 Revert "Reapply "perf: faster price formatting""
+  remotes/origin/zipi-ginzburg/main                        850884d Merge branch 'security/untrack-key'
+  remotes/origin/zipi-ginzburg/result                      9ee7434 result zipi-ginzburg 100/100
+  remotes/origin/zipi-ginzburg/review/noa-refund           9bc8115 docs: review of noa/refund - service fee wrongly included in refund
+  remotes/origin/zipi-ginzburg/security/untrack-key        bddd41f security: stop tracking js/config.js, add config.example.js
+
+### git log --graph --oneline --all -n 80
+*   07437e2 (HEAD -> main, tag: v1.1) feat: merge waitlist into main
+|\  
+| * 0e808c1 (feature/waitlist) feat: add joinWaitlist for sold-out waitlist signups
+* |   dd5fd6d feat: merge early access with student discount into main
+|\ \  
+| * | 3ec4b41 (feature/early-access) feat: raise club member ticket limit from 4 to 6
+| * | 788b9a3 revert: remove review.md committed to feature branch by mistake
+| * | 944bba6 docs: add review of noa/refund (refund includes service fee, tests fail)
+| * | c09aa44 feat: merge main into early access to include price display fix
+| |\| 
+| * |   ee18b66 feat: merge dana/promo student discount into early access
+| |\ \  
+| * | | 59ed96a feat: return null from calcTotal for invalid ticket quantity
+| * | | 633a4d2 feat: apply 20% member discount on ticket price in calcTotal
+| * | | 6ca65f8 feat: limit club members to 4 tickets in maxTickets
+* | | | c37f8b8 (security/untrack-key) docs: add js/config.example.js template without real API key
+* | | | 45caf24 fix: stop tracking js/config.js with payment API key and ignore it
+* | | | 1fb3484 (hotfix/concert-date) fix: correct concert date in events.js
+| |_|/  
+|/| |   
+* | | 6bd0c3e (hotfix/price) revert: undo "perf: faster price formatting" that showed ₪0.00 prices
+|/ /  
+| | * 31ba993 (review/noa-refund) docs: add review of noa/refund (refund includes service fee, tests fail)
+| | | * 72eafd6 (origin/iti-ravitz/result) result iti-ravitz 95/100
+| | | * d62514d (origin/efrat-bloch/result) result efrat-bloch 100/100
+| | | *   c2f2637 (tag: efrat-bloch/v1.1, origin/efrat-bloch/main) Merge branch 'feature/waitlist'
+| | | |\  
+| | | | * 9ff5d3e (origin/efrat-bloch/feature/waitlist) fix: reject invalid emails in joinWaitlist
+| | | * |   0cf0c3d Merge branch 'feature/early-access'
+| | | |\ \  
+| | | | * | efe45dd (origin/efrat-bloch/feature/early-access) test: fix expected total for 6 member tickets
+| | | * | | 8e263ad Merge branch 'feature/early-access'
+| | | |\| | 
+| | | | * | 874ac55 feat: raise member ticket limit from 4 to 6
+| | | | * | fa99562 test: cover club member pricing and limits
+| | | | * |   e61da3d Merge branch 'main' into feature/early-access
+| | | | |\ \  
+| | | | * \ \   c4df7ea Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| | | | |\ \ \  
+| | |_|_|/ / /  
+| |/| | | | |   
+| | | | * | | 9961c5c feat: member discount and qty validation in calcTotal
+| | | | * | | 8b1b619 feat: add member ticket limit to maxTickets
+| |_|_|/ / /  
+|/| | | | |   
+| | | * | |   a529700 Merge branch 'feature/waitlist'
+| | | |\ \ \  
+| | | | | |/  
+| | | | |/|   
+| | | | * | 6257bc1 Add joinWaitlist with email normalization, validation and dedup
+| | | | |/  
+| | | * | d7032a3 (origin/efrat-bloch/fix/remove-api-key) Stop tracking config.js with API key, add config.example.js template
+| | | * | 10657e7 fix: correct concert date in events.js
+| | | |/  
+| | | * eb78124 Merge hotfix/price: fix price showing 0
+| |_|/| 
+|/| | | 
+| | | * a4c41d6 (origin/efrat-bloch/hotfix/price) Revert "perf: faster price formatting"
+| |_|/  
+|/| |   
+| | | * 57d2872 (origin/racheli-man/result) result racheli-man 86/100
+| | | *   76cc4e4 (tag: racheli-man/v1.1, origin/racheli-man/main) Merge branch 'feature/early-access'
+| | | |\  
+| | | | * 46a821f (origin/racheli-man/feature/early-access) feat: raise member ticket limit from 4 to 6
+| | | | *   7834dc6 Merge branch 'main' into feature/early-access
+| | | | |\  
+| | | | * \   ad95866 merge: dana/promo into early-access, unify calcTotal(qty, isMember, isStudent)Member 20%, student 15%, not cumulative. Update student tests to the new signature.
+| | | | |\ \  
+| | |_|_|/ /  
+| |/| | | |   
+| | | | * | 587e09d feat: add member discount and ticket limit
+| |_|_|/ /  
+|/| | | |   
+| | | * | 850a935 (origin/racheli-man/security/untrack-key) security: untrack config.js with API key, add config.example.js
+| | | * | 482a44e (origin/racheli-man/hotfix/show-date) fix: correct concert date in events.js
+| | | |/  
+| | | * 25ac0cb (origin/racheli-man/hotfix/price, origin/racheli-man/feature/waitlist) revert: undo faster price formatting that broke price display
+| |_|/  
+|/| |   
+| | | * 5ffc8d9 (origin/racheli-man/review/noa-refund) docs: review of noa/refund - refund wrongly includes service fee
+| | |/  
+| | | * a9e6b8e (origin/efrat-bloch/review/noa-refund) review: refund formula wrongly includes service fee
+| | |/  
+| | | * bf18809 (origin/chaya-frishman/result) result chaya-frishman 100/100
+| | | *   b8c0d84 (tag: chaya-frishman/v1.1, origin/chaya-frishman/main) Merge branch 'feature/waitlist'
+| | | |\  
+| | | | * 3d741bf (origin/chaya-frishman/feature/waitlist) feat: add ticket waitlist
+| |_|_|/  
+|/| | |   
+| | | *   34c1025 Merge branch 'feature/early-access'
+| | | |\  
+| | | | * 33e478a (origin/chaya-frishman/feature/early-access) feat: raise member ticket limit to six
+| | | | *   1fcf807 Merge student promo into early access
+| | | | |\  
+| | |_|_|/  
+| |/| | |   
+| | | | * f6ca40e feat: add early access pricing and ticket limits
+| | | * | dffa921 security: stop tracking payment API key
+| | | * | c770fb9 fix: correct concert date in events.js
+| | | |/  
+| | | * a1d90a1 (origin/chaya-frishman/hotfix/price) Revert "perf: faster price formatting"
+| |_|/  
+|/| |   
+| | | * 83ac01a (origin/dvora-wiess/result) result dvora-wiess 96/100
+| | | *   fd9415f (tag: dvora-wiess/v1.1, origin/dvora-wiess/main) Merge branch 'feature/waitlist'
+| | | |\  
+| | | | * acb216f (origin/dvora-wiess/feature/waitlist) feat: add waitlist joinWaitlist function
+| | | * |   c03a88e Merge branch 'feature/early-access'
+| | | |\ \  
+| | | | * | 1ce9475 (origin/dvora-wiess/feature/early-access) feat: raise member ticket limit from 4 to 6
+| | | | * | ecc3e8d Merge branch 'main' into feature/early-access # Please enter a commit message to explain why this merge is necessary, # especially if it merges an updated upstream into a topic branch. # # Lines starting with '#' will be ignored, and an empty message aborts # the commit.
+| | | | * |   4cddbea merge dana/promo: student discount, non-stacking with member
+| | | | |\ \  
+| | |_|_|/ /  
+| |/| | | |   
+| | | | * | 13265d2 feat: member discount and 4-ticket limit
+| |_|_|/ /  
+|/| | | |   
+| | | * | 1563770 (origin/dvora-wiess/fix/remove-api-key) security: stop tracking config.js, add example config
+| | | * | 39bf517 (tag: dvora-wiess/v1.0.1, origin/dvora-wiess/hotfix/show-date) fix: correct concert date in events.js
+| | | |/  
+| | | * f9ca8fb (origin/dvora-wiess/hotfix/price) fix: revert perf formatting that showed 0.00 prices
+| |_|/  
+|/| |   
+| | | * c155dc1 (origin/chaya-frishman/review/noa-refund) docs: review Noa refund calculation
+| | |/  
+| | | * 272dfb0 (origin/dvora-wiess/review/noa-refund) docs: review of noa/refund - service fee wrongly refunded
+| | |/  
+| | | * 4ae713c (origin/miri-rot/result) result miri-rot 87/100
+| | | * fb522b0 (origin/miri-rot/review/noa-refund) Review noa/refund: service fee refunded by mistake
+| | |/  
+| | | * 9eab810 (tag: miri-rot/v1.1, origin/miri-rot/main, origin/miri-rot/feature/waitlist) Fix student test to use final calcTotal signature
+| | | *   ba9c7fc Merge branch 'feature/early-access'
+| | | |\  
+| | | | * 6956416 (origin/miri-rot/feature/early-access) Stop tracking config.js with API key, add example config
+| | | | * b12ce4d (origin/feature/early-access) Raise member ticket limit from 4 to 6
+| | | | *   7351e1c Merge dana/promo: student discount with early access
+| | | | |\  
+| | |_|_|/  
+| |/| | |   
+| | | | * b1a075e change calcTotal function2
+| | | | * 6717eee change calcTotal function
+| | | | * a438813 change the maxTickets function
+| | | | * d7384aa change the maxTickets function
+| |_|_|/  
+|/| | |
