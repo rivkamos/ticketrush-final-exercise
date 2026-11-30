@@ -19,7 +19,7 @@ function calcTotal(qty, isMember) {
   if (isMember)
     price = TICKET_PRICE * (1 - MEMBER_DISCOUNT);
   else
-    price = TICKET_PRICE + SERVICE_FEE;
+    price = TICKET_PRICE;
   return qty*(price+SERVICE_FEE)
 }
 
