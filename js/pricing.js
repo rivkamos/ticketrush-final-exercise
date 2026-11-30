@@ -2,7 +2,7 @@
 const TICKET_PRICE = 350;            // ₪ לכרטיס
 const SERVICE_FEE = 12;              // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;               // מקסימום כרטיסים להזמנה
-const MEMBER_MAX_TICKETS = 4;        // מקסימום לחברת מועדון
+const MEMBER_MAX_TICKETS = 6;  // מקסימום לחברת מועדון
 const MEMBER_DISCOUNT_PERCENT = 20;  // % הנחה לחברת מועדון
 const STUDENT_DISCOUNT_PERCENT = 15; // % הנחה לסטודנטית
 const STUDENT_DISCOUNT = STUDENT_DISCOUNT_PERCENT / 100; // נשמר בשביל הקוד של דנה
