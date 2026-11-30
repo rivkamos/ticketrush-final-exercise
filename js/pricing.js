@@ -1,5 +1,5 @@
 // מחירון TicketRush
-const MEMBER_MAX_TICKETS = 4;      // מכסה לחברות מועדון
+const MEMBER_MAX_TICKETS = 6;      // מכסה לחברות מועדון
 const MEMBER_DISCOUNT_PERCENT = 20; // הנחה על מחיר הכרטיס בלבד
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
