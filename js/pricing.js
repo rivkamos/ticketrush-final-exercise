@@ -15,3 +15,6 @@ function calcTotal(qty, isMember = false) {
   const pricePerTicket = isMember ? TICKET_PRICE * 0.8 : TICKET_PRICE;
   return qty * (pricePerTicket + SERVICE_FEE);
 }
+if (typeof module !== 'undefined') {
+  module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, maxTickets, calcTotal };
+}
