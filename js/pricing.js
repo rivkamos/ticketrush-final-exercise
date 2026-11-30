@@ -11,6 +11,10 @@ function calcTotal(qty) {
   return qty * (TICKET_PRICE + SERVICE_FEE);
 }
 
+function calcTotal(qty,ismember) {
+  return qty * (TICKET_PRICE*0.80 + SERVICE_FEE);
+}
+
 if (typeof module !== 'undefined') {
   module.exports = { TICKET_PRICE, SERVICE_FEE, MAX_TICKETS, maxTickets, calcTotal };
 }
