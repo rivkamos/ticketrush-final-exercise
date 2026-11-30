@@ -2,7 +2,7 @@
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
-const MEMBER_MAX_TICKETS = 4;
+const MEMBER_MAX_TICKETS = 6;   // מכסה לחברת מועדון
 const MEMBER_DISCOUNT = 0.2;    // חברת מועדון: 20% על מחיר הכרטיס
 const STUDENT_DISCOUNT = 0.15;  // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
