@@ -6,12 +6,18 @@ const MEMBER_MAX_TICKETS=4;
 const MEMBER_DISCOUNT=0.2
 function maxTickets(isMember) {
   if(isMember)
-      return MAX_TICKETS;
-    return MEMBER_MAX_TICKETS;
+       return MEMBER_MAX_TICKETS;
+
+  return MAX_TICKETS;   
 }
 
-function calcTotal(qty) {
-  return qty * (TICKET_PRICE + SERVICE_FEE);
+function calcTotal(qty,isMember) {
+  let price;
+  if(isMember)
+    price=TICKET_PRICE * (1 - MEMBER_DISCOUNT);
+  else
+    price=qty * (TICKET_PRICE + SERVICE_FEE);
+  return price
 }
 
 if (typeof module !== 'undefined') {
