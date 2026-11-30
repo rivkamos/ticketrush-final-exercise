@@ -6,7 +6,7 @@ const STUDENT_DISCOUNT = 0.15;
 const MEMBER_DISCOUNT = 0.20;
 
 function maxTickets(isMember = false) {
-  return isMember ? 4 : MAX_TICKETS;
+  return isMember ? 6 : MAX_TICKETS;
 }
 
 function calcTotal(qty, isMember = false, isStudent = false) {
