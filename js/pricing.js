@@ -11,6 +11,7 @@ function maxTickets(isMember) {
 const MEMBER_DISCOUNT_PERCENT = 20;   // הנחה לחברת מועדון (על הכרטיס בלבד)
 
 function calcTotal(qty, isMember) {
+    if (qty < 1 || qty > maxTickets(isMember)) return null;   // כמות לא חוקית
   const ticketPrice = isMember
     ? TICKET_PRICE * (100 - MEMBER_DISCOUNT_PERCENT) / 100
     : TICKET_PRICE;
