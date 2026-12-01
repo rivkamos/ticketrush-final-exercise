@@ -8,6 +8,10 @@ function maxTickets(isMember = false) {
 }
 
 function calcTotal(qty, isMember = false) {
+  if (!Number.isInteger(qty) || qty < 1 || qty > maxTickets(isMember)) {
+    return null;
+  }
+  
   const price = isMember? TICKET_PRICE * 0.8 : TICKET_PRICE;
   return qty * (price + SERVICE_FEE);
 }
