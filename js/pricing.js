@@ -9,8 +9,10 @@ function maxTickets(isMember = false) {
   return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
-function calcTotal(qty) {
-  return qty * (TICKET_PRICE + SERVICE_FEE);
+function calcTotal(qty, isMember = false) {
+  if (qty < 1 || qty > maxTickets(isMember)) return null;
+  const ticket = isMember ? TICKET_PRICE * (1 - MEMBER_DISCOUNT) : TICKET_PRICE;
+  return qty * (ticket + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
