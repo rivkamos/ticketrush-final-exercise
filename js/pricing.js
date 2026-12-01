@@ -5,7 +5,7 @@ const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה (לקו�
 const STUDENT_DISCOUNT = 0.15; // מבצע סטודנטיות: 15% על מחיר הכרטיס
 
 const MEMBER_DISCOUNT = 0.2;  // 20% הנחה על מחיר הכרטיס לחברות מועדון
-const MEMBER_MAX_TICKETS = 4; // מקסימום כרטיסים להזמנה (חברת מועדון)
+const MEMBER_MAX_TICKETS = 6; // מקסימום כרטיסים להזמנה (חברת מועדון)
 
 function maxTickets(isMember = false) {
   return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
