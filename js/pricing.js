@@ -9,8 +9,11 @@ function maxTickets(isMember) {
   return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
-function calcTotal(qty) {
-  return qty * (TICKET_PRICE + SERVICE_FEE);
+const MEMBER_DISCOUNT = 0.2; // 20% הנחה על מחיר הכרטיס בלבד
+
+function calcTotal(qty, isMember) {
+  const ticketPrice = isMember ? TICKET_PRICE * (1 - MEMBER_DISCOUNT) : TICKET_PRICE;
+  return qty * (ticketPrice + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
