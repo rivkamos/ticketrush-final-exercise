@@ -6,7 +6,7 @@ const STUDENT_DISCOUNT = 0.15; // מבצע סטודנטיות: 15% על מחיר
 
 function maxTickets(isMember) {
   if (isMember) {
-    return 4; // חברים יכולים להזמין פי 2 כרטיסים
+    return 6; // חברים יכולים להזמין פי 2 כרטיסים
   }
   return MAX_TICKETS;
 }
