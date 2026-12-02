@@ -2,13 +2,17 @@
 const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
-
-function maxTickets() {
-  return MAX_TICKETS;
+const MEMBER_MAX_TICKETS = 4;
+const MEMBER_DISCOUNT = 0.2;
+function maxTickets(isMember = false) {
+  return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
-
-function calcTotal(qty) {
-  return qty * (TICKET_PRICE + SERVICE_FEE);
+function calcTotal(qty, isMember = false) {
+  if (qty < 1 || qty > maxTickets(isMember)) {
+    return null;
+  }
+  const price = isMember ? TICKET_PRICE * (1 - MEMBER_DISCOUNT) : TICKET_PRICE;
+  return qty * (price + SERVICE_FEE);
 }
 
 if (typeof module !== 'undefined') {
