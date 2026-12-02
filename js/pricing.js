@@ -5,16 +5,13 @@ const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
 
 function maxTickets(isMember) {
   if (isMember) {
-    return 4; 
+    return 4; // חברים יכולים להזמין פי 2 כרטיסים
   }
   return MAX_TICKETS;
 }
 
 function calcTotal(qty, isMember=false) {
-  if(qty<1 || qty>maxTickets(isMember))
-  {
-    return null;
-  }
+  
   if(isMember)
   {
     return qty*((TICKET_PRICE*0.8) + SERVICE_FEE);
