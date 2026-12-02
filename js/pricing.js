@@ -3,8 +3,10 @@ const TICKET_PRICE = 350; // ₪ לכרטיס
 const SERVICE_FEE = 12;   // ₪ עמלת שירות לכל כרטיס
 const MAX_TICKETS = 8;    // מקסימום כרטיסים להזמנה
 
-function maxTickets() {
-  return MAX_TICKETS;
+const MEMBER_MAX_TICKETS = 4; // מקסימום לחברת מועדון
+
+function maxTickets(isMember) {
+  return isMember ? MEMBER_MAX_TICKETS : MAX_TICKETS;
 }
 
 function calcTotal(qty) {
