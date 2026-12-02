@@ -2,7 +2,7 @@
 const TICKET_PRICE = 350;      // per ticket
 const SERVICE_FEE = 12;        // per ticket, never discounted
 const MAX_TICKETS = 8;         // regular customer
-const MEMBER_MAX_TICKETS = 4;  // club member (early access)
+const MEMBER_MAX_TICKETS = 6;  // club member (early access)
 const MEMBER_DISCOUNT = 0.2;   // 20% off ticket price
 const STUDENT_DISCOUNT = 0.15; // 15% off ticket price
 
