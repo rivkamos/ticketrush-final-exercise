@@ -11,7 +11,10 @@ function maxTickets(isMember) {
 }
 
 function calcTotal(qty, isMember=false) {
-  
+  if(qty<1 || qty>maxTickets(isMember))
+  {
+    return null;
+  }
   if(isMember)
   {
     return qty*((TICKET_PRICE*0.8) + SERVICE_FEE);
