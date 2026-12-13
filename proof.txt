@@ -1,0 +1,76 @@
+### git worktree list
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/ticketrush"      7664ffd [main]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-early-access" c19b19f [feature/early-access]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-hotfix-date"  c8bf69d [hotfix/concert-date]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-hotfix-price" a2d90b1 [hotfix/price]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-noa-review"   f255e16 [review/noa-refund]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-security"     782fef1 [security/untrack-key]
+"C:/Users/h0556/Documents/\327\224\327\225\327\223\327\231\327\224 \327\220\327\231\327\234\327\231\327\220\327\221\327\231\327\231\327\221/tr-waitlist"     d8d6738 [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access                                 c19b19f (C:/Users/h0556/Documents/הודיה איליאבייב/tr-early-access) feat: raise club member quota from 4 to 6 tickets per order
++ feature/waitlist                                     d8d6738 (C:/Users/h0556/Documents/הודיה איליאבייב/tr-waitlist) test: cover waitlist normalization, validation and duplicates
++ hotfix/concert-date                                  c8bf69d (C:/Users/h0556/Documents/הודיה איליאבייב/tr-hotfix-date) fix: correct concert date in events.js
++ hotfix/price                                         a2d90b1 (C:/Users/h0556/Documents/הודיה איליאבייב/tr-hotfix-price) Revert "perf: faster price formatting"
+* main                                                 7664ffd [origin/main: ahead 14] Merge feature/waitlist: waitlist sign-up for sold-out shows
++ review/noa-refund                                    f255e16 (C:/Users/h0556/Documents/הודיה איליאבייב/tr-noa-review) [origin/noa/refund: ahead 1] docs: code review of noa/refund (request changes)
++ security/untrack-key                                 782fef1 (C:/Users/h0556/Documents/הודיה איליאבייב/tr-security) security: stop tracking payment API key in js/config.js
+  remotes/origin/HEAD                                  -> origin/main
+  remotes/origin/dana/promo                            d4b1e35 test: add student discount tests
+  remotes/origin/hodaya-ilyabayev/feature/early-access c19b19f feat: raise club member quota from 4 to 6 tickets per order
+  remotes/origin/hodaya-ilyabayev/feature/waitlist     d8d6738 test: cover waitlist normalization, validation and duplicates
+  remotes/origin/hodaya-ilyabayev/hotfix/concert-date  c8bf69d fix: correct concert date in events.js
+  remotes/origin/hodaya-ilyabayev/hotfix/price         a2d90b1 Revert "perf: faster price formatting"
+  remotes/origin/hodaya-ilyabayev/main                 7664ffd Merge feature/waitlist: waitlist sign-up for sold-out shows
+  remotes/origin/hodaya-ilyabayev/result               973c909 result hodaya-ilyabayev 100/100
+  remotes/origin/hodaya-ilyabayev/review/noa-refund    f255e16 docs: code review of noa/refund (request changes)
+  remotes/origin/hodaya-ilyabayev/security/untrack-key 782fef1 security: stop tracking payment API key in js/config.js
+  remotes/origin/main                                  6e5b25d feat: friendlier message for empty quantity
+  remotes/origin/noa/refund                            f7e8785 test: refund tests
+  remotes/origin/ruth/fixes                            fee9f58 wip: try new fonts
+
+### git log --graph --oneline --all -n 80
+* 973c909 (origin/hodaya-ilyabayev/result) result hodaya-ilyabayev 100/100
+*   7664ffd (HEAD -> main, tag: v1.1, origin/hodaya-ilyabayev/main) Merge feature/waitlist: waitlist sign-up for sold-out shows
+|\  
+| * d8d6738 (origin/hodaya-ilyabayev/feature/waitlist, feature/waitlist) test: cover waitlist normalization, validation and duplicates
+| * fd19b37 feat: add joinWaitlist for sold-out shows
+* |   b744259 Merge feature/early-access: club member presale with student discount
+|\ \  
+| * | c19b19f (origin/hodaya-ilyabayev/feature/early-access, feature/early-access) feat: raise club member quota from 4 to 6 tickets per order
+| * | b8e91df Merge main into feature/early-access: pick up the price display hotfix
+| |\| 
+| * |   d944a2c Merge origin/dana/promo: student discount alongside early access
+| |\ \  
+| | * | d4b1e35 (origin/dana/promo) test: add student discount tests
+| | * | 0841085 feat: student discount (15%)
+| * | | 162c8ab test: cover member pricing, quotas and invalid quantities
+| * | | 1da7f95 feat: member discount and ticket quota in pricing
+| |/ /  
+* | | 782fef1 (origin/hodaya-ilyabayev/security/untrack-key, security/untrack-key) security: stop tracking payment API key in js/config.js
+* | | c8bf69d (origin/hodaya-ilyabayev/hotfix/concert-date, hotfix/concert-date) fix: correct concert date in events.js
+| |/  
+|/|   
+* | a2d90b1 (origin/hodaya-ilyabayev/hotfix/price, hotfix/price) Revert "perf: faster price formatting"
+|/  
+| * f255e16 (origin/hodaya-ilyabayev/review/noa-refund, review/noa-refund) docs: code review of noa/refund (request changes)
+| * f7e8785 (origin/noa/refund) test: refund tests
+| * 61bfedd feat: refund calculation for cancelled orders
+|/  
+| * fee9f58 (origin/ruth/fixes) wip: try new fonts
+| * 72063d7 debug: dump state to console
+| * 20cd6a9 WIP: try removing ticket limits
+| * 8284d98 fix: correct concert date in events.js
+| * 339324e WIP: new checkout flow (do not merge)
+|/  
+* 6e5b25d (origin/main, origin/HEAD) feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 (tag: v1.0) feat: purchase page UI
+* f4c58bc feat: payment provider config
+* 2cc7e97 feat: event details data
+* 8a944f6 feat: ticket price calculation with tests
+* ed1b1e9 Initial commit: project skeleton and exercise tooling
