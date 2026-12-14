@@ -1,0 +1,68 @@
+### git worktree list
+C:/Users/Asus/Desktop/ticketrush          439a074 [main]
+C:/Users/Asus/Desktop/ticketrush-feature  c178b9a [feature/early-access] prunable
+C:/Users/Asus/Desktop/ticketrush-hotfix   e6b5bf8 [hotfix/price] prunable
+C:/Users/Asus/Desktop/ticketrush-review   f74fb59 [review/noa-refund] prunable
+C:/Users/Asus/Desktop/ticketrush-waitlist 6a6591d [feature/waitlist] prunable
+
+### git branch -a -vv
++ feature/early-access                                 c178b9a (C:/Users/Asus/Desktop/ticketrush-feature) feat: raise member ticket limit to six
++ feature/waitlist                                     6a6591d (C:/Users/Asus/Desktop/ticketrush-waitlist) feat: add waitlist email handling
++ hotfix/price                                         e6b5bf8 (C:/Users/Asus/Desktop/ticketrush-hotfix) Revert perf: faster price formatting
+* main                                                 439a074 [origin/main: ahead 12] Merge branch 'feature/waitlist'
++ review/noa-refund                                    f74fb59 (C:/Users/Asus/Desktop/ticketrush-review) [origin/noa/refund: ahead 1] review: flag service-fee refund bug
+  remotes/origin/HEAD                                  -> origin/main
+  remotes/origin/dana/promo                            d4b1e35 test: add student discount tests
+  remotes/origin/main                                  6e5b25d feat: friendlier message for empty quantity
+  remotes/origin/noa/refund                            f7e8785 test: refund tests
+  remotes/origin/ruth/fixes                            fee9f58 wip: try new fonts
+  remotes/origin/yehudit-strenger/feature/early-access c178b9a feat: raise member ticket limit to six
+  remotes/origin/yehudit-strenger/feature/waitlist     6a6591d feat: add waitlist email handling
+  remotes/origin/yehudit-strenger/hotfix/price         e6b5bf8 Revert perf: faster price formatting
+  remotes/origin/yehudit-strenger/main                 439a074 Merge branch 'feature/waitlist'
+  remotes/origin/yehudit-strenger/result               24e2fa9 result yehudit-strenger 100/100
+  remotes/origin/yehudit-strenger/review/noa-refund    f74fb59 review: flag service-fee refund bug
+
+### git log --graph --oneline --all -n 80
+* 24e2fa9 (origin/yehudit-strenger/result) result yehudit-strenger 100/100
+*   439a074 (HEAD -> main, tag: v1.1, origin/yehudit-strenger/main) Merge branch 'feature/waitlist'
+|\  
+| * 6a6591d (origin/yehudit-strenger/feature/waitlist, feature/waitlist) feat: add waitlist email handling
+* |   45e02d1 Merge branch 'feature/early-access'
+|\ \  
+| * | c178b9a (origin/yehudit-strenger/feature/early-access, feature/early-access) feat: raise member ticket limit to six
+| * | ea34aaa Merge branch 'hotfix/price' into feature/early-access
+| |\| 
+| * |   f99a52d Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| |\ \  
+| | * | d4b1e35 (origin/dana/promo) test: add student discount tests
+| | * | 0841085 feat: student discount (15%)
+| * | | 673ffee feat: add early-access member pricing
+| |/ /  
+* | | a5ef992 security: stop tracking local payment config
+* | | d927606 fix: correct concert date in events.js
+| |/  
+|/|   
+* | e6b5bf8 (origin/yehudit-strenger/hotfix/price, hotfix/price) Revert perf: faster price formatting
+|/  
+| * f74fb59 (origin/yehudit-strenger/review/noa-refund, review/noa-refund) review: flag service-fee refund bug
+| * f7e8785 (origin/noa/refund) test: refund tests
+| * 61bfedd feat: refund calculation for cancelled orders
+|/  
+| * fee9f58 (origin/ruth/fixes) wip: try new fonts
+| * 72063d7 debug: dump state to console
+| * 20cd6a9 WIP: try removing ticket limits
+| * 8284d98 fix: correct concert date in events.js
+| * 339324e WIP: new checkout flow (do not merge)
+|/  
+* 6e5b25d (origin/main, origin/HEAD) feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 (tag: v1.0) feat: purchase page UI
+* f4c58bc feat: payment provider config
+* 2cc7e97 feat: event details data
+* 8a944f6 feat: ticket price calculation with tests
+* ed1b1e9 Initial commit: project skeleton and exercise tooling
