@@ -1,0 +1,149 @@
+### git worktree list
+C:/Users/user1/ticketrush                   9458032 [main]
+C:/Users/user1/ticketrush-feature           c1c70ac [feature/early-access]
+C:/Users/user1/ticketrush-hotfix            eb06db4 [hotfix/price]
+C:/Users/user1/ticketrush-noa-refund        f7e8785 [noa/refund]
+C:/Users/user1/ticketrush-review-noa-refund b4aa59e [review/noa-refund]
+C:/Users/user1/ticketrush-security          4731179 [security/untrack-api-key]
+C:/Users/user1/ticketrush-waitlist          d6c1205 [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access                                      c1c70ac (C:/Users/user1/ticketrush-feature) Update member ticket limit to six
++ feature/waitlist                                          d6c1205 (C:/Users/user1/ticketrush-waitlist) Revert unrelated early-access changes from waitlist branch
++ hotfix/price                                              eb06db4 (C:/Users/user1/ticketrush-hotfix) Revert: restore price formatting in purchase view
+* main                                                      9458032 [origin/main: ahead 17] Merge payment config security remediation
++ noa/refund                                                f7e8785 (C:/Users/user1/ticketrush-noa-refund) [origin/noa/refund] test: refund tests
++ review/noa-refund                                         b4aa59e (C:/Users/user1/ticketrush-review-noa-refund) [origin/noa/refund: ahead 1] Review Noa refund calculation
++ security/untrack-api-key                                  4731179 (C:/Users/user1/ticketrush-security) Stop tracking local payment API config
+  remotes/origin/HEAD                                       -> origin/main
+  remotes/origin/avigayil-reznikov/feature/early-access     c1c70ac Update member ticket limit to six
+  remotes/origin/avigayil-reznikov/feature/waitlist         d6c1205 Revert unrelated early-access changes from waitlist branch
+  remotes/origin/avigayil-reznikov/hotfix/price             eb06db4 Revert: restore price formatting in purchase view
+  remotes/origin/avigayil-reznikov/main                     9458032 Merge payment config security remediation
+  remotes/origin/avigayil-reznikov/result                   60a6fe2 result avigayil-reznikov 100/100
+  remotes/origin/avigayil-reznikov/review/noa-refund        b4aa59e Review Noa refund calculation
+  remotes/origin/avigayil-reznikov/security/untrack-api-key 4731179 Stop tracking local payment API config
+  remotes/origin/dana/promo                                 d4b1e35 test: add student discount tests
+  remotes/origin/main                                       6e5b25d feat: friendlier message for empty quantity
+  remotes/origin/noa/refund                                 f7e8785 test: refund tests
+  remotes/origin/ruth/fixes                                 fee9f58 wip: try new fonts
+  remotes/origin/zilberberg-batya/feature/early-access      2418a68 feat(pricing): raise club member ticket cap from 4 to 6 per order
+  remotes/origin/zilberberg-batya/feature/waitlist          357d313 test(waitlist): cover validation, normalisation, duplicates and immutability
+  remotes/origin/zilberberg-batya/hotfix/price              bbca597 fix(format): revert broken price formatting that showed 0.00 to customers
+  remotes/origin/zilberberg-batya/main                      01218a2 merge: release waitlist sign-up into main
+  remotes/origin/zilberberg-batya/result                    dac1c60 result zilberberg-batya 96/100
+  remotes/origin/zilberberg-batya/review/noa-refund         b1206d8 review: noa/refund is not ready to merge - refund formula includes the service fee
+  remotes/origin/zilberberg-batya/security/untrack-api-key  9bc9099 security: stop tracking js/config.js which held the payment API key
+
+### git log --graph --oneline --all -n 80
+* f034413 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 8
+* 6ea6e84 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 8 start
+* c09aacf Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 7
+* c5a6228 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 7 start
+* 2ff4c8a Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 6
+* 71cd0c5 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 6 start
+* 539f1ae Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 5
+* 130393b Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 5 start
+* 4623823 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 4
+* 511d1ea Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 4 start
+* 0417a6c Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 3
+* 98b6df5 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 3 start
+* 02ccd79 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 2
+* 87226fd Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 2 start
+* 835b672 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 1
+* 750dd3a Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - turn 1 start
+* 5ec84b2 Agent host session fdd633dd-97a8-4e19-8dfb-c4655ee78104 - baseline checkpoint
+  * 60a6fe2 (origin/avigayil-reznikov/result) result avigayil-reznikov 100/100
+*   9458032 (HEAD -> main, tag: v1.1, origin/avigayil-reznikov/main) Merge payment config security remediation
+|\  
+| * 4731179 (origin/avigayil-reznikov/security/untrack-api-key, security/untrack-api-key) Stop tracking local payment API config
+* |   6ef7904 Merge waitlist while preserving updated pricing
+|\ \  
+| * | d6c1205 (origin/avigayil-reznikov/feature/waitlist, feature/waitlist) Revert unrelated early-access changes from waitlist branch
+| * | 743ff05 Feature: add waitlist email join helper
+* | |   f501c58 Merge early access and student promotion
+|\ \ \  
+| |_|/  
+|/| |   
+| * | c1c70ac (origin/avigayil-reznikov/feature/early-access, feature/early-access) Update member ticket limit to six
+| * |   5b7b01a Merge Dana student promo with member pricing decision
+| |\ \  
+* | | | 90e84b2 fix: correct concert date in events.js
+* | | | 3bdf70f Revert accidental early-access merge
+| |_|/  
+|/| |   
+* | | 84df5b0 Merge feature/early-access: add member pricing
+|\| | 
+| * |   07a5538 Merge hotfix/price for working format tests
+| |\ \  
+| * | | 2125674 Feature: add early access ticket pricing
+* | | |   d0566a8 Merge hotfix/price: restore price formatting
+|\ \ \ \  
+| |/ / /  
+|/| / /   
+| |/ /    
+| * / eb06db4 (origin/avigayil-reznikov/hotfix/price, hotfix/price) Revert: restore price formatting in purchase view
+|/ /  
+| | * 2b924ef Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 7
+| | * 93f27d9 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 7 start
+| | * 2c2815c Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 6
+| | * a2a665f Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 6 start
+| | * ba1cb02 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 5
+| | * 4dc7115 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 5 start
+| | * 627347d Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 4
+| | * 512d979 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 4 start
+| | * 593ec69 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 3
+| | * 5fa02b7 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 3 start
+| | * 1bab1f7 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 2
+| | * 7e448f5 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 2 start
+| | * 5824a73 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 1
+| | * dd84997 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - turn 1 start
+| |  \ 
+| |   * a540637 Agent host session 3bab5516-21ea-406a-9c1d-6ab7868b8138 - baseline checkpoint
+| | * b4aa59e (origin/avigayil-reznikov/review/noa-refund, review/noa-refund) Review Noa refund calculation
+| | |   * dac1c60 (origin/zilberberg-batya/result) result zilberberg-batya 96/100
+| | | *   01218a2 (tag: zilberberg-batya/v1.1, origin/zilberberg-batya/main) merge: release waitlist sign-up into main
+| | | |\  
+| | | | * 357d313 (origin/zilberberg-batya/feature/waitlist) test(waitlist): cover validation, normalisation, duplicates and immutability
+| | | | * d706327 feat(waitlist): add joinWaitlist for sold-out sign-ups
+| | | * |   b687945 merge: release early access with student promo into main
+| | | |\ \  
+| | | | * | 2418a68 (origin/zilberberg-batya/feature/early-access) feat(pricing): raise club member ticket cap from 4 to 6 per order
+| | | | * | 24cd249 merge: bring the price-formatting hotfix from main into early access
+| | | | |\| 
+| | | | * |   4be311d merge: combine student promo (dana/promo) with early access
+| | | | |\ \  
+| | |_|_|/ /  
+| |/| | | |   
+| * | | | | d4b1e35 (origin/dana/promo) test: add student discount tests
+| * | | | | 0841085 feat: student discount (15%)
+|/ / / / /  
+| | | * | b85d6a7 test(pricing): cover member discount, caps and invalid quantities
+| | | * | 8dd1830 feat(pricing): 20% member discount on ticket price with 4-ticket cap
+| |_|/ /  
+|/| | |   
+| | * | 9bc9099 (origin/zilberberg-batya/security/untrack-api-key) security: stop tracking js/config.js which held the payment API key
+| | * | f5b668a fix: correct concert date in events.js
+| | |/  
+| | * bbca597 (origin/zilberberg-batya/hotfix/price) fix(format): revert broken price formatting that showed 0.00 to customers
+| |/  
+|/|   
+| | * b1206d8 (origin/zilberberg-batya/review/noa-refund) review: noa/refund is not ready to merge - refund formula includes the service fee
+| |/  
+| * f7e8785 (origin/noa/refund, noa/refund) test: refund tests
+| * 61bfedd feat: refund calculation for cancelled orders
+|/  
+| * fee9f58 (origin/ruth/fixes) wip: try new fonts
+| * 72063d7 debug: dump state to console
+| * 20cd6a9 WIP: try removing ticket limits
+| * 8284d98 fix: correct concert date in events.js
+| * 339324e WIP: new checkout flow (do not merge)
+|/  
+* 6e5b25d (origin/main, origin/HEAD) feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 (tag: v1.0) feat: purchase page UI
+* f4c58bc feat: payment provider config
