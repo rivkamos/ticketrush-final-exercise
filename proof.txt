@@ -1,0 +1,75 @@
+### git worktree list
+C:/לימודים/פרויקט GIT/ticketrush               85c8ff0 [main]
+C:/לימודים/review-noa                          f7e8785 [review/noa-refund] prunable
+C:/לימודים/ticketrush-date                     817be7f [hotfix/date] prunable
+C:/לימודים/ticketrush-early-access             dde4a0c [feature/early-access] prunable
+C:/לימודים/ticketrush-hotfix                   0487a51 [hotfix/price] prunable
+C:/לימודים/ticketrush-security                 12570b6 [hotfix/secret] prunable
+C:/לימודים/waitlist                            1f7f8d0 [feature/waitlist] prunable
+
+### git branch -a -vv
++ feature/early-access                             dde4a0c (C:/לימודים/ticketrush-early-access) Raise club member ticket quota from 4 to 6 per order
++ feature/waitlist                                 1f7f8d0 (C:/לימודים/waitlist) Add tests for joinWaitlist
++ hotfix/date                                      817be7f (C:/לימודים/ticketrush-date) fix: correct concert date in events.js
++ hotfix/price                                     0487a51 (C:/לימודים/ticketrush-hotfix) Revert 'perf: faster price formatting' - it made prices display as 0.00
++ hotfix/secret                                    12570b6 (C:/לימודים/ticketrush-security) Stop tracking js/config.js, add .gitignore and config.example.js
+* main                                             85c8ff0 [origin/main: ahead 14] Merge feature/waitlist: joinWaitlist
++ review/noa-refund                                f7e8785 (C:/לימודים/review-noa) [origin/noa/refund] test: refund tests
+  remotes/origin/HEAD                              -> origin/main
+  remotes/origin/dana/promo                        d4b1e35 test: add student discount tests
+  remotes/origin/main                              6e5b25d feat: friendlier message for empty quantity
+  remotes/origin/noa/refund                        f7e8785 test: refund tests
+  remotes/origin/rivka-betdin/feature/early-access dde4a0c Raise club member ticket quota from 4 to 6 per order
+  remotes/origin/rivka-betdin/feature/waitlist     1f7f8d0 Add tests for joinWaitlist
+  remotes/origin/rivka-betdin/hotfix/date          817be7f fix: correct concert date in events.js
+  remotes/origin/rivka-betdin/hotfix/price         0487a51 Revert 'perf: faster price formatting' - it made prices display as 0.00
+  remotes/origin/rivka-betdin/hotfix/secret        12570b6 Stop tracking js/config.js, add .gitignore and config.example.js
+  remotes/origin/rivka-betdin/main                 85c8ff0 Merge feature/waitlist: joinWaitlist
+  remotes/origin/rivka-betdin/result               3f6baa4 result rivka-betdin 92/100
+  remotes/origin/rivka-betdin/review/noa-refund    f7e8785 test: refund tests
+  remotes/origin/ruth/fixes                        fee9f58 wip: try new fonts
+
+### git log --graph --oneline --all -n 80
+* 3f6baa4 (origin/rivka-betdin/result) result rivka-betdin 92/100
+*   85c8ff0 (HEAD -> main, tag: v1.1, origin/rivka-betdin/main) Merge feature/waitlist: joinWaitlist
+|\  
+| * 1f7f8d0 (origin/rivka-betdin/feature/waitlist, feature/waitlist) Add tests for joinWaitlist
+| * a4ac82d Add joinWaitlist with email normalization and dedupe
+* |   142d698 Merge feature/early-access: member and student pricing
+|\ \  
+| * | dde4a0c (origin/rivka-betdin/feature/early-access, feature/early-access) Raise club member ticket quota from 4 to 6 per order
+| * | c2f3ba0 Merge main into early-access to pick up price display hotfix
+| |\| 
+| * |   99d5567 Merge dana/promo into early-access: student 15% discount, larger of member/student applies
+| |\ \  
+| | * | d4b1e35 (origin/dana/promo) test: add student discount tests
+| | * | 0841085 feat: student discount (15%)
+| * | | 757b9ef Add tests for member pricing and quantity limits
+| * | | 7772e17 Add member discount and 4-ticket cap to pricing
+| |/ /  
+* | | 12570b6 (origin/rivka-betdin/hotfix/secret, hotfix/secret) Stop tracking js/config.js, add .gitignore and config.example.js
+* | | 817be7f (origin/rivka-betdin/hotfix/date, hotfix/date) fix: correct concert date in events.js
+| |/  
+|/|   
+* | 0487a51 (origin/rivka-betdin/hotfix/price, hotfix/price) Revert 'perf: faster price formatting' - it made prices display as 0.00
+|/  
+| * fee9f58 (origin/ruth/fixes) wip: try new fonts
+| * 72063d7 debug: dump state to console
+| * 20cd6a9 WIP: try removing ticket limits
+| * 8284d98 fix: correct concert date in events.js
+| * 339324e WIP: new checkout flow (do not merge)
+|/  
+| * f7e8785 (origin/rivka-betdin/review/noa-refund, origin/noa/refund, review/noa-refund) test: refund tests
+| * 61bfedd feat: refund calculation for cancelled orders
+|/  
+* 6e5b25d (origin/main, origin/HEAD) feat: friendlier message for empty quantity
+* 9119fe2 fix: typo in hero heading
+* a61f4ad feat: add footer with links
+* 73924c4 perf: faster price formatting
+* 03bd4dd docs: update artist lineup text
+* c44fbf8 feat: add early-access promo banner
+* 62f48b5 (tag: v1.0) feat: purchase page UI
+* f4c58bc feat: payment provider config
+* 2cc7e97 feat: event details data
+* 8a944f6 feat: ticket price calculation with tests
+* ed1b1e9 Initial commit: project skeleton and exercise tooling
