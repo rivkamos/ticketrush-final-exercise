@@ -1,0 +1,172 @@
+### git worktree list
+C:/Users/user1/Desktop/git/ticketrush-final-exercise  c8d804a [main]
+C:/Users/user1/Desktop/git/ticketrush-early-access    942604a [feature/early-access]
+C:/Users/user1/Desktop/git/ticketrush-hotfix-price    b3cf65b [hotfix/price]
+C:/Users/user1/Desktop/git/ticketrush-waitlist        b58ce59 [feature/waitlist]
+
+### git branch -a -vv
++ feature/early-access                                     942604a (C:/Users/user1/Desktop/git/ticketrush-early-access) fix: increase member ticket limit to 6
++ feature/waitlist                                         b58ce59 (C:/Users/user1/Desktop/git/ticketrush-waitlist) feat: add waitlist
++ hotfix/price                                             b3cf65b (C:/Users/user1/Desktop/git/ticketrush-hotfix-price) Revert "Restore exercise state: undo student revert of "perf: faster price formatting""
+* main                                                     c8d804a [origin/main: ahead 9] Merge branch 'feature/early-access'
+  remotes/origin/HEAD                                      -> origin/main
+  remotes/origin/main                                      155473a Restore exercise state: undo student revert of "perf: faster price formatting"
+  remotes/origin/pessia-wolf-heineman/feature/early-access 942604a fix: increase member ticket limit to 6
+  remotes/origin/pessia-wolf-heineman/feature/waitlist     b58ce59 feat: add waitlist
+  remotes/origin/pessia-wolf-heineman/hotfix/price         b3cf65b Revert "Restore exercise state: undo student revert of "perf: faster price formatting""
+  remotes/origin/pessia-wolf-heineman/main                 c8d804a Merge branch 'feature/early-access'
+  remotes/origin/pessia-wolf-heineman/result               11c3970 result pessia-wolf-heineman 83/100
+
+### git log --graph --oneline --all -n 80
+* 11c3970 (origin/pessia-wolf-heineman/result) result pessia-wolf-heineman 83/100
+*   c8d804a (HEAD -> main, tag: v1.1, tag: pessia-wolf-heineman/v1.1, origin/pessia-wolf-heineman/main) Merge branch 'feature/early-access'
+|\  
+| * 942604a (origin/pessia-wolf-heineman/feature/early-access, feature/early-access) fix: increase member ticket limit to 6
+| * d6359fe feat: add early access member pricing
+* |   2ab6ce6 Merge branch 'feature/waitlist'
+|\ \  
+| * | b58ce59 (origin/pessia-wolf-heineman/feature/waitlist, feature/waitlist) feat: add waitlist
+* | | 785a290 security: remove API key from tracked files
+* | | 7fb4319 fix: correct concert date in events.js
+|/ /  
+* |   415ac8c Merge branch 'hotfix/price'
+|\ \  
+| |/  
+|/|   
+| * b3cf65b (origin/pessia-wolf-heineman/hotfix/price, hotfix/price) Revert "Restore exercise state: undo student revert of "perf: faster price formatting""
+|/  
+| *   2df89cb (tag: racheli-kelerman/v1.1) Merge branch 'security/untrack-key'
+| |\  
+| | * 98479f2 security: untrack js/config.js and add config.example.js
+| |/  
+|/|   
+| *   725b775 Merge branch 'hotfix/concert-date'
+| |\  
+| | * 06143bb fix: correct concert date in events.js
+| |/  
+|/|   
+| *   63f0a01 Merge branch 'feature/early-access'
+| |\  
+| | * b9a48d3 feat: raise member ticket limit from 4 to 6
+| | * dc3ba74 test: update student tests for new calcTotal signature
+| | *   e0cb8dd Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| | |\  
+| | * | 1ea24dd feat: return null from calcTotal for invalid quantity
+| | * | 347a96b feat: apply 20% member discount in calcTotal (service fee excluded)
+| | * | f69848a feat: add member ticket limit to maxTickets
+| |/ /  
+|/| |   
+| * |   c8ff002 Merge branch 'feature/waitlist'
+| |\ \  
+| | * | 19e3d28 feat: add joinWaitlist for sold-out waitlist
+| |/ /  
+|/| |   
+| * | c4d118a Revert "perf: faster price formatting"
+|/ /  
+| | * e6c7ec2 (tag: tzivi-cohen/v1.1) Stop tracking js/config.js (API key); add config.example.js template
+| | * fdb2f35 fix: correct concert date in events.js
+| | *   669f174 Merge feature/waitlist: sold-out email waitlist
+| | |\  
+| | | * c01f78b Add joinWaitlist for sold-out email signups
+| | * | 63a8b75 Raise club member ticket limit to 6 per updated requirements
+| | * | fe7d055 Merge main into feature/early-access to include price display fix
+| | |\| 
+| | | * ddee44b Revert "perf: faster price formatting"
+| |_|/  
+|/| |   
+| | * 7686bdc Update student tests to final calcTotal(qty, isMember, isStudent) signature
+| | *   d61d57c Merge dana/promo: combine member and student discounts (largest wins)
+| | |\  
+| | |/  
+| |/|   
+| | * 1d6032a Return null from calcTotal for invalid ticket quantity
+| | * e1af7f8 Apply 20% member discount on ticket price (service fee not discounted)
+| | * ae468ed Limit club members to 4 tickets per order
+| |/  
+|/|   
+| | *   5c8045b (tag: ruth-gotfrid/v1.1) Merge branch 'feature/waitlist'
+| | |\  
+| | | * 7a4e690 feat: add joinWaitlist for sold-out waitlist
+| | * |   d2f978d Merge branch 'feature/early-access'
+| | |\ \  
+| | | * | 192ad39 feat: raise member ticket limit from 4 to 6
+| | | * |   d172394 Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| | | |\ \  
+| | |_|/ /  
+| |/| | |   
+| | | * | f32ccb9 feat: early access member discount and ticket limit
+| | * | | 934a345 fix: valid syntax in config.example.js
+| | * | | 0253e93 security: replace real key with placeholder in config.example.js
+| | * | | 68de445 security: stop tracking API key, add config.example.js
+| | * | | f3a6e5d fix: correct concert date in events.js
+| | |/ /  
+| | * | db9c444 Revert "feat: add joinWaitlist for sold-out waitlist"
+| | * | 5ac2d0f feat: add joinWaitlist for sold-out waitlist
+| | |/  
+| | * b312153 Revert "perf: faster price formatting"
+| |/  
+|/|   
+| | *   9cbe193 (tag: eti-shmuelevitz/v1.1) Merge branch 'feature/waitlist'
+| | |\  
+| | | * a0d498b feat: add joinWaitlist for sold-out waitlist
+| | * |   4bb3401 Merge branch 'feature/early-access'
+| | |\ \  
+| | | * | 1b4e3b4 feat: raise member ticket limit from 4 to 6
+| | | * | 924eee5 Merge branch 'main' into feature/early-access
+| | | |\| 
+| | | * |   ad00e67 Merge remote-tracking branch 'origin/dana/promo' into feature/early-access
+| | | |\ \  
+| | |_|/ /  
+| |/| | |   
+| | | * | bfe530d feat: add member discount and member ticket limit to pricing
+| |_|/ /  
+|/| | |   
+| | * | 90a7e5d security: untrack config.js with API key and add config.example.js
+| | * | 2391696 fix: correct concert date in events.js
+| | |/  
+| | * 893ea9a Revert "perf: faster price formatting"
+| |/  
+|/|   
+| | *   1dcc5ec (tag: riki-yelin/v1.1) Merge branch 'security/untrack-key'
+| | |\  
+| | | * b89d045 security: untrack config.js with API key, add example and gitignore
+| | * |   b9af17e Merge branch 'feature/waitlist'
+| | |\ \  
+| | | * | 424260e feat: add joinWaitlist for sold-out email waitlist
+| | * | |   c1f5827 Merge branch 'feature/early-access'
+| | |\ \ \  
+| | | |_|/  
+| | |/| |   
+| | | * | 9b1d843 feat: raise club member ticket limit from 4 to 6
+| | | * | d46394b Merge branch 'main' into feature/early-access
+| | | |\| 
+| | | * |   099158d merge dana/promo: student discount with final signature calcTotal(qty, isMember, isStudent)
+| | | |\ \  
+| | |_|/ /  
+| |/| | |   
+| | | * | 3cf5c42 feat: return null for invalid quantity in calcTotal
+| | | * | 5cf95ac feat: 20% member discount on ticket price in calcTotal
+| | | * | f4476ed feat: limit club members to 4 tickets in maxTickets
+| |_|/ /  
+|/| | |   
+| | * | 8ae4a70 fix: correct concert date in events.js
+| | |/  
+| | * ca90b3d Revert "perf: faster price formatting"
+| |/  
+|/|   
+| | *   e8f7906 (tag: racheli-man/v1.1) Merge branch 'feature/waitlist'
+| | |\  
+| | | * fb0f659 feat: add joinWaitlist with tests
+| | * |   f5a99a8 Merge branch 'feature/early-access'
+| | |\ \  
+| | | * | 67c3687 feat: raise member ticket limit from 4 to 6
+| | | * | 256d9c1 Merge branch 'main' into feature/early-access
+| | | |\| 
+| | | * |   5600b25 merge: dana/promo into early-access, unify calcTotal(qty, isMember, isStudent)
+| | | |\ \  
+| | |_|/ /  
+| |/| | |   
+| | | * | aad709c feat: member discount and quantity validation in calcTotal
+| | | * | 0eaf7e7 feat: add member ticket limit to maxTickets
+| |_|/ /  
+|/| | |
