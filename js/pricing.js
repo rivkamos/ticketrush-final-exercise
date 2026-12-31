@@ -14,13 +14,13 @@ function calcTotal(qty, isMember, isStudent) {
   if (!Number.isInteger(qty) || qty <= 0) return null;
   if (qty > maxTickets(isMember)) return null;
 
-  // ההנחות לא מצטברות: רק ההנחה הגדולה מביניהן
-  let discount = 0;
-  if (isMember) discount = Math.max(discount, MEMBER_DISCOUNT_PERCENT / 100);
-  if (isStudent) discount = Math.max(discount, STUDENT_DISCOUNT);
+  // ההנחות אינן מצטברות — נבחרת רק ההנחה הגבוהה מביניהן
+  const memberDiscount = isMember ? MEMBER_DISCOUNT_PERCENT / 100 : 0;
+  const studentDiscount = isStudent ? STUDENT_DISCOUNT : 0;
+  const discount = Math.max(memberDiscount, studentDiscount);
 
   const ticketTotal = qty * TICKET_PRICE * (1 - discount);
-  const feeTotal = qty * SERVICE_FEE; // עמלת השירות לא מקבלת הנחה
+  const feeTotal = qty * SERVICE_FEE; // עמלת השירות אינה מקבלת הנחה
 
   return ticketTotal + feeTotal;
 }
