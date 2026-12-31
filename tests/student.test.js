@@ -16,6 +16,10 @@ test('discounts do not accumulate', function () {
     assertEq(calcTotal(2, true, true), 584);
 });
 
-test('member ticket limit is preserved', function () {
-    assertEq(calcTotal(5, true, true), null);
+test('member can buy 6 tickets', function () {
+  assertEq(calcTotal(6, true, true), 1752);
+});
+
+test('member cannot buy 7 tickets', function () {
+  assertEq(calcTotal(7, true, true), null);
 });
